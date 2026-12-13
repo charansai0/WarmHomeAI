@@ -1,0 +1,10 @@
+held_out_region,Average baseline,Deprivation only,LightGBM (all features),R² (LightGBM),neighbourhoods
+South East,3.2327,2.1989,0.984,0.8267,5571
+South West,2.8232,1.98,1.0373,0.8533,3407
+East of England,2.8771,2.0491,1.0482,0.8457,3758
+East Midlands,3.1877,2.2407,1.0944,0.8769,2847
+Yorkshire and The Humber,3.4047,2.0959,1.1847,0.8708,3355
+North West,3.0867,1.9791,1.2338,0.8421,4567
+London,2.3433,2.1306,1.8327,0.4011,4994
+North East,2.9274,2.2293,1.8514,0.6327,1682
+West Midlands,3.9142,2.9631,1.9958,0.7001,3574

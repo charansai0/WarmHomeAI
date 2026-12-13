@@ -1,0 +1,4 @@
+model,leave-one-region-out,random 5-fold
+Average baseline,3.0707,3.021
+Deprivation only,2.196,2.1392
+LightGBM (all features),1.3355,1.0717

@@ -1,0 +1,8 @@
+# environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# data: downloaded from Kaggle by notebook 01, then rebuilt by the notebooks
+data/

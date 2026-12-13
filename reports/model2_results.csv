@@ -1,0 +1,4 @@
+model,MAE,RMSE,R²
+Average baseline,3.0707,3.9743,-0.0284
+Deprivation only,2.196,2.8814,0.4595
+LightGBM (all features),1.3355,1.7647,0.7973

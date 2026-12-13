@@ -1,0 +1,4 @@
+approach,precision,recall,F1,flagged
+A. Rule checks,0.78,0.2233,0.3472,859
+B. SAP score model,0.585,0.311,0.4061,1595
+C. Error classifier,0.8517,0.758,0.8021,2670
