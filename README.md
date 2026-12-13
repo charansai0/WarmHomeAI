@@ -6,6 +6,8 @@ MSc Artificial Intelligence, Advanced Practice project, Teesside University.
 
 **Author:** Charan Sai (S3558152)  |  **Supervisor:** Shatha Ghareeb
 
+**GitHub repository:** https://github.com/charansai0/WarmHomeAI
+
 ## Data
 
 Public Kaggle dataset: **EPCs & England Fuel Poverty Dataset**
@@ -80,6 +82,13 @@ With ordinary random 5-fold cross-validation the same LightGBM model scores an M
 ## How to run
 
 Requires Python 3.10 and an internet connection (for the Kaggle download). Run every command from the `WarmHomeAI` folder.
+
+**0. Get the code**
+
+```bash
+git clone https://github.com/charansai0/WarmHomeAI.git
+cd WarmHomeAI
+```
 
 **1. Set up the environment**
 
